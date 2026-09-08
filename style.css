@@ -2250,3 +2250,54 @@ a {
     }
 
 }
+/* =========================
+   MOBILE NAVIGATION
+========================= */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 12px 18px;
+    }
+
+    .logo {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .logo-text strong {
+        font-size: 11px;
+    }
+
+    .logo-text span {
+        display: none;
+    }
+
+    .nav-btn {
+        padding: 10px 14px;
+        font-size: 11px;
+    }
+
+    .nav {
+        order: 3;
+        width: 100%;
+        display: flex;
+        gap: 20px;
+        overflow-x: auto;
+        white-space: nowrap;
+        padding: 8px 2px 10px;
+        scrollbar-width: none;
+    }
+
+    .nav::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav a {
+        flex: 0 0 auto;
+        font-size: 13px;
+    }
+
+}
